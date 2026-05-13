@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Me</title>
+    <meta name="description" content="Send me an email directly from the web." />
+    <style>
+      :root {
+        --bg: hsl(30 30% 98%);
+        --fg: hsl(20 14% 12%);
+        --muted: hsl(20 10% 40%);
+        --primary: hsl(14 85% 55%);
+        --primary-fg: hsl(0 0% 100%);
+        --card: hsl(0 0% 100%);
+        --border: hsl(20 15% 90%);
+        --shadow: 0 20px 50px -20px hsl(14 85% 55% / 0.35);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: hsl(20 14% 8%);
+          --fg: hsl(30 30% 96%);
+          --muted: hsl(20 10% 65%);
+          --card: hsl(20 14% 12%);
+          --border: hsl(20 14% 20%);
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background:
+          radial-gradient(circle at 20% 10%, hsl(14 85% 55% / 0.15), transparent 50%),
+          radial-gradient(circle at 80% 90%, hsl(35 90% 60% / 0.15), transparent 50%),
+          var(--bg);
+        color: var(--fg);
+        display: grid;
+        place-items: center;
+        padding: 2rem 1.25rem;
+      }
+      .card {
+        width: 100%;
+        max-width: 520px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 2.5rem;
+        text-align: center;
+        box-shadow: 0 10px 40px -15px hsl(20 14% 12% / 0.15);
+      }
+      .eyebrow {
+        font-size: 0.75rem;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--primary);
+        font-weight: 700;
+        margin: 0 0 0.75rem;
+      }
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(1.75rem, 4vw, 2.25rem);
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+      }
+      p.lead {
+        margin: 0 0 1.75rem;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        padding: 0.95rem 1.5rem;
+        background: var(--primary);
+        color: var(--primary-fg);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        border-radius: 999px;
+        box-shadow: var(--shadow);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      .btn:hover { transform: translateY(-2px) scale(1.02); }
+      .btn:active { transform: translateY(0); }
+      .btn svg { width: 18px; height: 18px; }
+      .hint {
+        margin-top: 1.5rem;
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+      .hint code {
+        background: var(--border);
+        padding: 2px 6px;
+        border-radius: 6px;
+        font-size: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Send me an email</h1>
+      <p class="lead">
+        Click the button below to open Gmail in a new tab with a pre-filled
+        message ready to send.
+      </p>
+      <a
+        id="emailBtn"
+        class="btn"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Hello%20from%20your%20website&body=Hi%20there%2C%0D%0A%0D%0AI%20found%20your%20website%20and%20wanted%20to%20get%20in%20touch.%0D%0A%0D%0AThanks%21"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+          <path d="m3 7 9 6 9-6"/>
+        </svg>
+        Email me on Gmail
+      </a>
+      <p class="hint">
+        Replace <code>your.name@gmail.com</code> in the link with your real Gmail address.
+      </p>
+    </main>
+  </body>
+</html>

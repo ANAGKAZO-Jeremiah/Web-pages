@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Anagkazo Outreach International | Outreach</title>
+<meta name="description" content="Discover our story, mission, vision, impact, and the communities we serve. Get in touch with our founder." />
+<link rel="stylesheet" href="../css/Outreach.css" />
+</head>
+<body>
+  <!-- ============ NAV ============ -->
+  <header class="nav-wrap">
+    <nav class="nav glass-surface glass-sheen" aria-label="Primary">
+      <a href="#home" class="logo" aria-label="Home">
+        <span class="logo-img"><img src="../pics/logo.png" alt="Logo" width="36" height="36" /></span>
+        <span class="logo-text">Lumen</span>
+      </a>
+
+      <ul class="tabs" role="menubar">
+        <li role="none"><a role="menuitem" href="#home">Home</a></li>
+
+        <li class="has-sub" role="none">
+          <button class="tab-btn" aria-haspopup="true" aria-expanded="false">
+            About
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="submenu glass-surface glass-sheen" role="menu">
+            <li><a href="#about" role="menuitem">Who we are</a></li>
+            <li><a href="#mission" role="menuitem">Mission & Vision</a></li>
+            <li><a href="#story" role="menuitem">Our Story</a></li>
+          </ul>
+        </li>
+
+        <li class="has-sub" role="none">
+          <button class="tab-btn" aria-haspopup="true" aria-expanded="false">
+            Programs
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="submenu glass-surface glass-sheen" role="menu">
+            <li><a href="#what-we-do" role="menuitem">What we do</a></li>
+            <li><a href="#impact" role="menuitem">Impact</a></li>
+            <li><a href="#targets" role="menuitem">Group targets</a></li>
+          </ul>
+        </li>
+
+        <li role="none"><a role="menuitem" href="#location">Location</a></li>
+        <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="controls">
+        <button id="themeToggle" class="icon-btn glass-pill" aria-label="Toggle theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="menuToggle" class="icon-btn glass-pill mobile-only" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu" hidden>
+      <div class="mobile-overlay" data-close></div>
+      <div class="mobile-panel glass-surface glass-sheen">
+        <div class="mobile-head">
+          <a href="#home" class="logo" data-close>
+            <img src="../pics/logo.png" alt="Logo" width="32" height="32" />
+            <span class="logo-text">Lumen</span>
+          </a>
+          <button class="icon-btn glass-pill" data-close aria-label="Close menu">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <ul class="mobile-list">
+          <li><a href="#home" data-close>Home</a></li>
+          <li class="m-has-sub">
+            <button class="m-tab">About
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="m-sub">
+              <li><a href="#about" data-close>Who we are</a></li>
+              <li><a href="#mission" data-close>Mission & Vision</a></li>
+              <li><a href="#story" data-close>Our Story</a></li>
+            </ul>
+          </li>
+          <li class="m-has-sub">
+            <button class="m-tab">Programs
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="m-sub">
+              <li><a href="#what-we-do" data-close>What we do</a></li>
+              <li><a href="#impact" data-close>Impact</a></li>
+              <li><a href="#targets" data-close>Group targets</a></li>
+            </ul>
+          </li>
+          <li><a href="#location" data-close>Location</a></li>
+          <li><a href="#contact" data-close>Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Ambient background blobs -->
+  <div class="ambient">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <main id="home" class="page">
+    <!-- ============ FOUNDER HERO ============ -->
+    <section class="hero">
+      <div class="hero-img glass-surface glass-sheen">
+        <img src="../pics/Shabz.jpeg" alt="Portrait of our founder" width="768" height="960" />
+      </div>
+      <div class="hero-body">
+        <span class="pill glass-pill">Meet the founder</span>
+        <h1>Shabamukama Judith</h1>
+        <p class="role">Founder & CEO Of Anagkazo Outreach International</p>
+        <p class="lead">
+          Shabamukama also known as Shabz is a community builder, educator, and lifelong advocate for
+          equitable opportunity. With over a decade of work across grassroots
+          organizing, public policy, and social entrepreneurship, she founded
+          this initiative to bridge the gap between underserved communities
+          and the resources that can transform their futures.
+        </p>
+        <p class="lead">
+          Her work has been recognized internationally, but she'll tell you the
+          real measure is the people whose lives quietly change — the student
+          who graduates, the entrepreneur who launches, the family that finds
+          its footing.
+        </p>
+        <div class="cta-row">
+          <a class="btn-primary glass-pill" href="https://mail.google.com/mail/?view=cm&fs=1&to=shabamukamajudith@gmail.comcom&su=">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z M4 6l8 7 8-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Inbox the founder
+          </a>
+          <a class="btn-ghost" href="#mission">Learn more →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHO WE ARE ============ -->
+    <section id="about" class="section">
+      <div class="section-title">
+        <span class="pill glass-pill">About Us</span>
+        <h2>We Are a Movement, Not Just An Organization.</h2>
+      </div>
+      <div class="card glass-surface glass-sheen prose">
+        <p>Anagkazo Outreach is a non-profit organization founded in 2022 by Shabamukama Judith, then a student at St. Julian High School.</p>
+        <p>
+          The idea was born from a simple but powerful observation: at the end of school terms, many students leave behind usable items such as soap,
+           books, pens, and other scholastic materials. These items are often wasted due to poor handling or lack of awareness.
+        </p>
+        <p>
+         In response, Judith initiated a project titled “Rural–Urban Distribution of Scholastic Materials Around Uganda.” The aim was to collect these 
+         unused resources and redistribute them to underserved communities where they are needed most.
+        </p>
+        <p>
+          Since its founding, Anagkazo Outreach has grown into a structured initiative supported by co-founders Melody and Eli, alongside a developing 
+          team and volunteer network.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ MISSION / VISION ============ -->
+    <section id="mission" class="section grid-2">
+      <div class="card glass-surface glass-sheen">
+        <span class="pill glass-pill">Our Mission</span>
+        <h2>Whats Our Role.</h2>
+        <p>To empower teenagers through education, mentorship, and resource distribution by creating opportunities that enable them to grow, learn, and build sustainable futures.</p>
+      </div>
+      <div class="card glass-surface glass-sheen">
+        <span class="pill glass-pill">Our Vision</span>
+        <h2>Where We Are Going.</h2>
+        <p>To see a productive, creative, and empowered generation of young people in Uganda—where every teenager is given the opportunity to thrive regardless of their background.</p>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section id="story" class="section">
+      <div class="section-title">
+        <span class="pill glass-pill">Our Story</span>
+        <h2>How It Started.</h2>
+      </div>
+      <div class="card glass-surface glass-sheen prose">
+        <p>What started as a school-based initiative has grown into a community-driven outreach movement.</p>
+        <p>Through the collection and redistribution of unused scholastic materials, Anagkazo Outreach bridges the gap between urban surplus and rural need—turning waste into opportunity.</p>
+        <p>The organization continues to expand its impact by combining resource distribution with mentorship, skills training, and community engagement.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE DO ============ -->
+    <section id="what-we-do" class="section">
+      <div class="section-title">
+        <span class="pill glass-pill">What we do</span>
+        <h2>Programs that move the needle.</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card glass-surface glass-sheen"><h3>Education access</h3><p>Scholarships, tutoring, school supplies, and digital literacy programs for learners from primary school through university.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Mentorship networks</h3><p>We pair young people with mentors in their fields of interest, building long-term relationships that outlast any single program.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Skills & entrepreneurship</h3><p>Hands-on workshops in trades, technology, and small-business development, paired with seed grants and ongoing coaching.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Women & girls empowerment</h3><p>Safe spaces, leadership training, and economic programs that put resources directly in the hands of women and girls.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Community health</h3><p>Health drives, mental-health awareness, and partnerships with local clinics to bring preventative care closer to home.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Civic engagement</h3><p>Workshops on rights, voting, and local advocacy — equipping communities to shape decisions that affect their lives.</p></div>
+      </div>
+
+      <div class="card glass-surface glass-sheen objectives">
+        <h3>Our objectives</h3>
+        <ul>
+          <li>Reach 50,000 learners across our regions by 2030.</li>
+          <li>Train 1,000 community facilitators to run local chapters.</li>
+          <li>Fund 500 micro-enterprises led by women and young people.</li>
+          <li>Build 25 community learning hubs in underserved areas.</li>
+          <li>Establish lasting partnerships with 100+ local institutions.</li>
+          <li>Sustain transparent, community-led reporting every quarter.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ IMPACT ============ -->
+    <section id="impact" class="section">
+      <div class="section-title">
+        <span class="pill glass-pill">Our impact</span>
+        <h2>Numbers that started as names.</h2>
+      </div>
+      <div class="grid-4">
+        <div class="card glass-surface glass-sheen stat"><div class="k">12,400+</div><div class="v">Learners supported</div></div>
+        <div class="card glass-surface glass-sheen stat"><div class="k">320+</div><div class="v">Mentors active</div></div>
+        <div class="card glass-surface glass-sheen stat"><div class="k">85</div><div class="v">Communities reached</div></div>
+        <div class="card glass-surface glass-sheen stat"><div class="k">94%</div><div class="v">Program completion</div></div>
+      </div>
+      <p class="muted-lead">Behind every figure is a person whose story we know. We measure success not in attendance, but in graduations, launches, promotions, and the quiet confidence of someone who realizes — often for the first time — that the future has a place for them.</p>
+    </section>
+
+    <!-- ============ GROUP TARGETS ============ -->
+    <section id="targets" class="section">
+      <div class="section-title">
+        <span class="pill glass-pill">Who we serve</span>
+        <h2>Our group targets.</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card glass-surface glass-sheen"><h3>Youth (10–24)</h3><p>Students, school leavers, and early-career young adults navigating critical transitions.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Women & girls</h3><p>With dedicated programs addressing education, safety, leadership, and economic independence.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Low-income families</h3><p>Households facing barriers to education, healthcare, and stable income generation.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Rural communities</h3><p>Remote and under-resourced areas often overlooked by mainstream programs and services.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Aspiring entrepreneurs</h3><p>First-time founders and informal traders ready to formalize, grow, and hire.</p></div>
+        <div class="card glass-surface glass-sheen"><h3>Displaced & vulnerable groups</h3><p>People rebuilding after displacement, hardship, or systemic exclusion.</p></div>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION ============ -->
+    <section id="location" class="section">
+      <div class="section-title">
+        <span class="pill glass-pill">Where we are</span>
+        <h2>Our location.</h2>
+      </div>
+      <div class="card glass-surface glass-sheen grid-2-inner">
+        <div>
+          <h3>Headquarters</h3>
+          <p>Wakiso District<br />Gayaza, Uganda</p>
+          <p class="muted small">Open Monday – Friday, 9:00 – 17:00 WAT</p>
+        </div>
+        <div>
+          <h3>Active regions</h3>
+          <ul class="plain">
+            <li>West Africa — Nigeria, Ghana, Senegal</li>
+            <li>East Africa — Kenya, Uganda</li>
+            <li>Diaspora chapters — UK, US, Canada</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="footer">
+    <div class="footer-inner card glass-surface glass-sheen">
+      <div>
+        <h3>Follow our work</h3>
+        <p class="muted">Updates from the field, stories from participants, and ways to get involved — across every platform.</p>
+      </div>
+      <div class="socials">
+        <a class="icon-btn glass-pill" href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a class="icon-btn glass-pill" href="#" aria-label="Twitter / X"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+        <a class="icon-btn glass-pill" href="#" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10v7M7 7v.01M11 17v-4a3 3 0 016 0v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+        <a class="icon-btn glass-pill" href="#" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3V5h-3a4 4 0 00-4 4v2H7v4h3v6h4v-6h3l1-4h-4V9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
+        <a class="icon-btn glass-pill" href="#" aria-label="YouTube"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 10l4 2-4 2z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> Outreach Initiative. All rights reserved.</p>
+  </footer>
+
+  <script src="../javascript/Outreach.js"></script>
+</body>
+</html>

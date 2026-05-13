@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Upcoming Scripture Union events — camps, conferences, outreach and worship gatherings." />
+<title>Anagkazo Eagles | Events Tab </title>
+<link rel="stylesheet" href="../css/Nav.css">
+<link rel="stylesheet" href="../css/events.css">
+</head>
+<body>
+  <!-- ============== LIQUID GLASS NAVBAR ============== -->
+<header class="nav" id="nav">
+  <div class="nav__inner glass">
+    <!-- LOGO SLOT: replace src with your logo file (e.g. assets/logo.png or .svg) -->
+    <a href="Nav.html" class="nav__logo" aria-label="Scripture Union home">
+      <img src="../pics/Anagkazo.png" alt="Scripture Union" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'"/>
+      <span class="nav__logo-fallback">Anagkazo<strong> Eagles Fellowship</strong></span>
+    </a>
+
+    <nav class="nav__menu" aria-label="Primary">
+      <ul class="nav__list">
+        <li class="nav__item has-sub">
+          <a href="#about" class="nav__link">About us<span class="caret"></span></a>
+          <div class="submenu glass">
+            <a href="mission.html">Our Mission</a>
+            <a href="Story.html">Our Story</a>
+            <a href="team.html">Team & Leaders</a>
+          </div>
+        </li>
+        <li class="nav__item has-sub">
+          <a href="#ministries" class="nav__link">Ministries <span class="caret"></span></a>
+          <div class="submenu glass submenu--wide">
+            <div>
+              <h4>Programms</h4>
+              <a href="Gallery.html">Gallery</a>
+              <a href="events.html">Events</a>
+            </div>
+            <div>
+              <h4>Platforms</h4>
+              <a href="devotions.html">Devotions</a>
+              <a href="Books.html">Books</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav__item has-sub">
+          <a href="#get-involved" class="nav__link">Resources <span class="caret"></span></a>
+          <div class="submenu glass">
+            <a href="Books.html">Books</a>
+            <a href="Papers.html">Past Papers</a>
+          </div>
+        </li>
+        <li class="nav__item"><a href="contact.html" class="nav__link">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle light/dark mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Get in Touch With Us." class="nav__cta">Email Us</a>
+
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile drawer -->
+  <div class="drawer glass" id="drawer">
+    <ul>
+      <li><details><summary>About Us</summary>
+        <a href="mission.html">Our Mission</a><a href="Story.html">Our Story</a><a href="team.html">Team & Leaders</a>
+      </details></li>
+      <li><details><summary>Ministries</summary>
+        <a href="events.html">Events</a><a href="Outreach.html">Outreach</a>
+      </details></li>
+      <li><details><summary>Resources</summary>
+        <a href="Books.html">Books</a><a href="Papers.html">Past Papers</a>
+      </details></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Get in Touch With Us." class="drawer__cta">Email Us</a></li>
+    </ul>
+  </div>
+</header>
+
+  <main>
+    <!-- Header -->
+    <header class="page-header">
+      <div class="container">
+        <p class="eyebrow">What's coming up</p>
+        <h1>Events &amp; Gatherings</h1>
+        <p class="lead">
+          Conferences, worship nights and outreach Saturdays — see what's coming up and how to get involved. We can't wait to see you there!
+        </p>
+      </div>
+    </header>
+
+    <!-- Featured -->
+    <section class="featured-section">
+      <div class="container">
+        <h2 class="section-title">Next up</h2>
+        <article id="featured-event" class="featured-card" aria-live="polite">
+          <!-- injected by JS -->
+        </article>
+      </div>
+    </section>
+
+    <!-- Grid -->
+    <section class="grid-section">
+      <div class="container">
+        <h2 class="section-title">Full calendar</h2>
+        <div id="events-grid" class="events-grid">
+          <!-- injected by JS -->
+        </div>
+        <p id="empty-state" class="empty-state" hidden>
+          No upcoming events right now — check back soon.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="eyebrow accent">Find us online</p>
+      <h3>Connect with Scripture Union</h3>
+      <p class="footer-lead">
+        Follow along for stories, encouragement and event updates wherever you spend your time.
+      </p>
+
+      <ul class="socials" aria-label="Social media">
+        <li><a href="https://www.instagram.com/anagkazomedia?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248m0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008m4.807-8.875a1.078 1.078 0 1 0 0 2.156 1.078 1.078 0 1 0 0-2.156"></path><path d="M20.533 6.111A4.6 4.6 0 0 0 17.9 3.479a6.6 6.6 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.6 6.6 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.6 6.6 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71s0 2.753.056 3.71c.015.748.156 1.486.419 2.187a4.6 4.6 0 0 0 2.634 2.632 6.6 6.6 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.6 6.6 0 0 0 2.186-.419 4.6 4.6 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.6 6.6 0 0 0-.421-2.217m-1.218 9.532a5 5 0 0 1-.311 1.688 3 3 0 0 1-1.712 1.711 5 5 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a5 5 0 0 1-1.669-.311 3 3 0 0 1-1.719-1.711 5.1 5.1 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654s0-2.686.053-3.655a5 5 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5 5 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a5 5 0 0 1 1.67.311 3 3 0 0 1 1.712 1.712 5.1 5.1 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655s0 2.698-.043 3.654z"></path>
+</svg></a></li>
+        <li><a href="https://www.facebook.com/@frankmutebi" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.6-1.6h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.6H7.6V14h2.7v8h3.2z"/></svg></a></li>
+        <li><a href="https://www.youtube.com/@AnagkazoEaglesFellowship" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.7-.8-1.6-.8-2-.9C16 4 12 4 12 4s-4 0-6.8.3c-.4.1-1.3.1-2 .9-.6.6-.8 2-.8 2S2.2 8.8 2.2 10.5v1.6c0 1.7.2 3.3.2 3.3s.2 1.4.8 2c.7.8 1.7.8 2.1.9 1.5.1 6.7.3 6.7.3s4 0 6.8-.3c.4-.1 1.3-.1 2-.9.6-.6.8-2 .8-2s.2-1.6.2-3.3v-1.6c0-1.7-.2-3.3-.2-3.3zM10 14V9l5 2.5L10 14z"/></svg></a></li>
+        <li><a href="https://www.tiktok.com/@stjulian.anagakazo.media?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3a5 5 0 0 0 4.5 4.5v3a8 8 0 0 1-4.5-1.4v6.4a6 6 0 1 1-6-6c.4 0 .7 0 1 .1v3.2a3 3 0 1 0 2 2.8V3h3z"/></svg></a></li>
+        <li><a href="https://whatsapp.com/channel/0029VbAvoT2C6Zva0ddcYJ19" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path fill-rule="evenodd" d="M18.403 5.633A8.92 8.92 0 0 0 12.053 3c-4.948 0-8.976 4.027-8.978 8.977 0 1.582.413 3.126 1.198 4.488L3 21.116l4.759-1.249a9 9 0 0 0 4.29 1.093h.004c4.947 0 8.975-4.027 8.977-8.977a8.93 8.93 0 0 0-2.627-6.35m-6.35 13.812h-.003a7.45 7.45 0 0 1-3.798-1.041l-.272-.162-2.824.741.753-2.753-.177-.282a7.45 7.45 0 0 1-1.141-3.971c.002-4.114 3.349-7.461 7.465-7.461a7.4 7.4 0 0 1 5.275 2.188 7.42 7.42 0 0 1 2.183 5.279c-.002 4.114-3.349 7.462-7.461 7.462m4.093-5.589c-.225-.113-1.327-.655-1.533-.73s-.354-.112-.504.112-.58.729-.711.879-.262.168-.486.056-.947-.349-1.804-1.113c-.667-.595-1.117-1.329-1.248-1.554s-.014-.346.099-.458c.101-.1.224-.262.336-.393s.149-.224.224-.374.038-.281-.019-.393c-.056-.113-.505-1.217-.692-1.666-.181-.435-.366-.377-.504-.383a10 10 0 0 0-.429-.008.83.83 0 0 0-.599.28c-.206.225-.785.767-.785 1.871s.804 2.171.916 2.321 1.582 2.415 3.832 3.387c.536.231.954.369 1.279.473.537.171 1.026.146 1.413.089.431-.064 1.327-.542 1.514-1.066s.187-.973.131-1.067-.207-.151-.43-.263" clip-rule="evenodd"></path>
+</svg></a></li>
+      </ul>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Scripture Union. All rights reserved.</p>
+        <p>Made with care for our community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../javascript/Nav.js" defer></script>
+  <script src="../javascript/events.js" defer></script>
+</body>
+</html>

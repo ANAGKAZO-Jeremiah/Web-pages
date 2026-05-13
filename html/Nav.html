@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title> Anagkazo | Homepage</title>
+<meta name="description" content="Scripture Union exists to bring the good news of Jesus Christ to children, young people and families." />
+<link rel="stylesheet" href="../css/Nav.css" />
+</head>
+<body>
+
+<!-- ============== LIQUID GLASS NAVBAR ============== -->
+<header class="nav" id="nav">
+  <div class="nav__inner glass">
+    <!-- LOGO SLOT: replace src with your logo file (e.g. assets/logo.png or .svg) -->
+    <a href="Nav.html" class="nav__logo" aria-label="Scripture Union home">
+      <img src="../pics/Anagkazo.png" alt="Scripture Union" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'"/>
+      <span class="nav__logo-fallback">Anagkazo<strong> Eagles Fellowship</strong></span>
+    </a>
+
+    <nav class="nav__menu" aria-label="Primary">
+      <ul class="nav__list">
+        <li class="nav__item has-sub">
+          <a href="#about" class="nav__link">About us<span class="caret"></span></a>
+          <div class="submenu glass">
+            <a href="mission.html">Our Mission</a>
+            <a href="Story.html">Our Story</a>
+            <a href="team.html">Team & Leaders</a>
+          </div>
+        </li>
+        <li class="nav__item has-sub">
+          <a href="#ministries" class="nav__link">Ministries <span class="caret"></span></a>
+          <div class="submenu glass submenu--wide">
+            <div>
+              <h4>Programms</h4>
+              <a href="Gallery.html">Gallery</a>
+              <a href="events.html">Events</a>
+            </div>
+            <div>
+              <h4>Platforms</h4>
+              <a href="devotions.html">Devotions</a>
+              <a href="Books.html">Books</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav__item has-sub">
+          <a href="#get-involved" class="nav__link">Resources <span class="caret"></span></a>
+          <div class="submenu glass">
+            <a href="Books.html">Books</a>
+            <a href="Papers.html">Past Papers</a>
+          </div>
+        </li>
+        <li class="nav__item"><a href="contact.html" class="nav__link">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle light/dark mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Get in Touch With Us." class="nav__cta">Email Us</a>
+
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile drawer -->
+  <div class="drawer glass" id="drawer">
+    <ul>
+      <li><details><summary>About Us</summary>
+        <a href="mission.html">Our Mission</a><a href="Story.html">Our Story</a><a href="team.html">Team & Leaders</a>
+      </details></li>
+      <li><details><summary>Ministries</summary>
+        <a href="events.html">Events</a><a href="Gallery.html">Gallery</a>
+      </details></li>
+      <li><details><summary>Resources</summary>
+        <a href="Books.html">Books</a><a href="Papers.html">Past Papers</a>
+      </details></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Get in Touch With Us." class="drawer__cta">Email Us</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ============== HERO ============== -->
+<section class="hero" id="home">
+  <video class="hero__video" autoplay muted loop playsinline poster="assets/su-hero-poster.jpg">
+    <source src="../pics/Web intro 2.mp4" type="video/mp4" />
+  </video>
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <p class="kicker">Anagkazo Eagles Fellowship</p>
+    <h1>Helping Young People<br/>Know Jesus.</h1>
+    <p class="lede">Through camps, schools work, and everyday faith — we walk with the next generation as they discover the love of God.</p>
+    <div class="hero__cta">
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Get Involved With Us." class="btn btn--primary">Get Involved</a>
+      <a href="Story.html" class="btn btn--ghost">Our Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============== MISSION ============== -->
+<section class="section" id="mission">
+  <div class="container reveal">
+    <p class="kicker">Our Mission</p>
+    <h2>Compelling Souls and turning them into winners.</h2>
+    <p class="lede lede--dark">Luke 14:23 NIV-"Then the master told his servant, ‘Go out to the roads and country lanes and compel them to come in, so that my house will be full."</p>
+  </div>
+</section>
+
+<!-- ============== STORIES ============== -->
+<section class="section section--alt" id="stories">
+  <div class="container">
+    <p class="kicker">Stories</p>
+    <h2>Lives changed by the word of God.</h2>
+    <div class="grid">
+      <article class="card reveal">
+        <img src="../pics/WhatsApp Image 2026-04-24 at 11.43.25 PM.jpeg" alt="Young people at a Scripture Union camp" />
+        <h3>Praise and Worship</h3>
+        <p>A time that often becomes a turning point of friendship, fun, and faith.</p>
+      </article>
+      <article class="card reveal">
+        <img src="../pics/WhatsApp Image 2026-04-27 at 7.55.13 PM.jpeg" alt="Open Bible with notes" />
+        <h3>Sunday Services</h3>
+        <p>Listening to the word and doing by what it means.</p>
+      </article>
+      <article class="card reveal">
+        <img src="../pics/WhatsApp Image 2026-04-27 at 7.50.09 PM.jpeg" alt="Community Outreach" />
+        <h3>Community Outreach</h3>
+        <p>Anagkazos building lasting relationships with the God to the Community.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== VERSE ============== -->
+<section class="verse" id="verse">
+  <div class="container reveal">
+    <blockquote>
+      <span class="orange-text"></span>“You are the light of the world. A town built on a hill cannot be hidden… let your light shine before others, that they may see your good deeds and glorify your Father in heaven.”
+      <cite>— Matthew 5:14–16 (NIV)</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============== GET INVOLVED ============== -->
+<section class="section" id="get-involved">
+  <div class="container">
+    <p class="kicker">Get Involved</p>
+    <h2>Join the mission.</h2>
+    <div class="grid grid--3">
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Help the Outreach." class="tile reveal"><h3>Help the Outreach →</h3><p>Serve to the people in need.</p></a>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Donate." class="tile reveal"><h3>Donate →</h3><p>Help us reach more young people with hope.</p></a>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Prayer Request." class="tile reveal"><h3>Send us your Pray →</h3><p>Stand with us in prayer for this generation.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <h2>Together for the next generation.</h2>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Anagkazomedia23@gmail.com.com&su=Get in Touch With Us." class="btn btn--primary">Contact Us</a>
+    <p class="footer__small">© <span id="year"></span> Anagkazo Eagles | All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="../javascript/Nav.js"></script>
+</body>
+</html>
